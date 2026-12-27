@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-label="Delivery outcome distribution: dot ball 30 percent, single 27, four 13, two 11, six 7, wide 5, no-ball 3, wicket 3, three 1">
+  <rect width="1200" height="500" fill="#0c1712"/>
+  <rect x="0.5" y="0.5" width="1199" height="499" fill="none" stroke="#27352f"/>
+
+  <text x="40" y="48" font-family="Manrope, 'Segoe UI', sans-serif" font-size="20" font-weight="600" fill="#e8eee9">Delivery outcome distribution</text>
+  <text x="40" y="72" font-family="'DM Sans', 'Segoe UI', sans-serif" font-size="12" fill="#8a9a8f">Weighted sampling table in server/src/simulator/engine.js — the nine weights total 100, so each weight is also its share of deliveries.</text>
+
+  <g font-family="'DM Sans', 'Segoe UI', sans-serif" font-size="11">
+    <rect x="40" y="96" width="12" height="12" rx="2" fill="#338ced"/>
+    <text x="60" y="106" fill="#c6d2c8">Legal delivery, runs off the bat</text>
+    <rect x="248" y="96" width="12" height="12" rx="2" fill="#e76624"/>
+    <text x="268" y="106" fill="#c6d2c8">Illegal delivery, extra conceded</text>
+    <rect x="462" y="96" width="12" height="12" rx="2" fill="#00a888"/>
+    <text x="482" y="106" fill="#c6d2c8">Wicket</text>
+  </g>
+
+  <g stroke="#1d2b23">
+    <path d="M342 132V432M493 132V432M645 132V432M797 132V432M948 132V432M1100 132V432"/>
+  </g>
+  <path d="M190 132V432" stroke="#34443a"/>
+  <path d="M190 432H1100" stroke="#34443a"/>
+
+  <g font-family="'DM Mono', Consolas, monospace" font-size="10" fill="#8a9a8f" text-anchor="middle">
+    <text x="190" y="452">0</text>
+    <text x="342" y="452">5</text>
+    <text x="493" y="452">10</text>
+    <text x="645" y="452">15</text>
+    <text x="797" y="452">20</text>
+    <text x="948" y="452">25</text>
+    <text x="1100" y="452">30</text>
+  </g>
+  <text x="645" y="476" font-family="'DM Sans', 'Segoe UI', sans-serif" font-size="11" fill="#8a9a8f" text-anchor="middle">Share of generated deliveries (%)</text>
+
+  <g font-family="'DM Sans', 'Segoe UI', sans-serif" font-size="12" fill="#c6d2c8" text-anchor="end">
+    <text x="174" y="164">Dot ball</text>
+    <text x="174" y="196">Single</text>
+    <text x="174" y="228">Four</text>
+    <text x="174" y="260">Two</text>
+    <text x="174" y="292">Six</text>
+    <text x="174" y="324">Wide</text>
+    <text x="174" y="356">No-ball</text>
+    <text x="174" y="388">Wicket</text>
+    <text x="174" y="420">Three</text>
+  </g>
+
+  <g>
+    <path d="M190 152H1096a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4H190Z" fill="#338ced"/>
+    <path d="M190 184H1005a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4H190Z" fill="#338ced"/>
+    <path d="M190 216H580a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4H190Z" fill="#338ced"/>
+    <path d="M190 248H520a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4H190Z" fill="#338ced"/>
+    <path d="M190 280H398a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4H190Z" fill="#338ced"/>
+    <path d="M190 312H338a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4H190Z" fill="#e76624"/>
+    <path d="M190 344H277a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4H190Z" fill="#e76624"/>
+    <path d="M190 376H277a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4H190Z" fill="#00a888"/>
+    <path d="M190 408H216a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4H190Z" fill="#338ced"/>
+  </g>
+
+  <g font-family="'DM Mono', Consolas, monospace" font-size="11" fill="#e8eee9">
+    <text x="1112" y="164">30%</text>
+    <text x="1021" y="196">27%</text>
+    <text x="596" y="228">13%</text>
+    <text x="536" y="260">11%</text>
+    <text x="414" y="292">7%</text>
+    <text x="354" y="324">5%</text>
+    <text x="293" y="356">3%</text>
+    <text x="293" y="388">3%</text>
+    <text x="232" y="420">1%</text>
+  </g>
+</svg>

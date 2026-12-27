@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-label="Layout diagram of the simulated match centre page">
+  <rect width="1200" height="620" fill="#08120f"/>
+  <rect x="0.5" y="0.5" width="1199" height="619" fill="none" stroke="#1f2d26"/>
+
+  <!-- header -->
+  <rect x="0" y="0" width="1200" height="58" fill="#08120f"/>
+  <line x1="0" y1="58" x2="1200" y2="58" stroke="#1c2923"/>
+  <path d="M40 18h24v18l-7 6H40Z" fill="#c7f36b"/>
+  <text x="46" y="33" font-family="Manrope, sans-serif" font-size="13" font-weight="800" fill="#08120f">K</text>
+  <text x="76" y="34" font-family="Manrope, sans-serif" font-size="12" font-weight="800" letter-spacing="2" fill="#e8eee9">KRIKBUZZ <tspan fill="#c7f36b">LIVE</tspan></text>
+  <text x="1058" y="34" font-family="'DM Sans', sans-serif" font-size="11" fill="#c5cec8">Sign out</text>
+
+  <text x="80" y="92" font-family="'DM Mono', monospace" font-size="9" letter-spacing="1" fill="#87968b">← BACK TO SCORES</text>
+
+  <!-- score header -->
+  <g transform="translate(80 108)">
+    <rect x="0" y="0" width="1040" height="134" fill="#101c16" stroke="#29372e"/>
+    <g transform="translate(40 40)">
+      <path d="M0 0h28v21l-14 7L0 21Z" fill="#25352b" stroke="#688045"/>
+      <text x="8" y="16" font-family="Manrope, sans-serif" font-size="12" font-weight="700" fill="#c7f36b">M</text>
+      <text x="0" y="44" font-family="Manrope, sans-serif" font-size="9" font-weight="700" fill="#e8eee9">METRO</text>
+      <text x="0" y="56" font-family="Manrope, sans-serif" font-size="9" font-weight="700" fill="#e8eee9">STRIKERS</text>
+      <text x="92" y="18" font-family="'DM Mono', monospace" font-size="9" fill="#607066">VS</text>
+      <path d="M136 0h28v21l-14 7L136 21Z" fill="#29303a" stroke="#738295"/>
+      <text x="144" y="16" font-family="Manrope, sans-serif" font-size="12" font-weight="700" fill="#d3dfeb">H</text>
+      <text x="136" y="44" font-family="Manrope, sans-serif" font-size="9" font-weight="700" fill="#e8eee9">HARBOUR</text>
+      <text x="136" y="56" font-family="Manrope, sans-serif" font-size="9" font-weight="700" fill="#e8eee9">HAWKS</text>
+    </g>
+    <g transform="translate(400 34)" text-anchor="middle">
+      <rect x="-56" y="-14" width="112" height="18" fill="#152019" stroke="#3b4a3e"/>
+      <text x="0" y="-1" font-family="'DM Mono', monospace" font-size="8" fill="#a9b8aa">SIMULATED DEMO</text>
+      <text x="0" y="22" font-family="'DM Mono', monospace" font-size="9" letter-spacing="1" fill="#8c9a90">INNINGS 2 · HARBOUR HAWKS BATTING</text>
+      <text x="0" y="66" font-family="Manrope, sans-serif" font-size="34" font-weight="600" letter-spacing="-1.6" fill="#e8eee9">96<tspan fill="#637368" font-size="20">/</tspan>3</text>
+      <text x="0" y="88" font-family="'DM Mono', monospace" font-size="9" fill="#7f8e83">CRR 8.22 · NEED 53 off 50</text>
+    </g>
+    <g transform="translate(1000 46)" text-anchor="end" font-family="'DM Mono', monospace" font-size="9">
+      <text x="0" y="0" fill="#89968c">SIMULATED DEMO · CYCLE 3</text>
+      <text x="0" y="22" fill="#9eb184">LIVE</text>
+    </g>
+  </g>
+
+  <!-- feed heading -->
+  <g transform="translate(80 282)">
+    <text x="0" y="0" font-family="'DM Mono', monospace" font-size="9" letter-spacing="1.4" fill="#9aad9f">DEMO DELIVERY FEED</text>
+    <text x="0" y="28" font-family="Manrope, sans-serif" font-size="21" font-weight="600" fill="#e8eee9">Ball by ball</text>
+  </g>
+
+  <!-- ball rows -->
+  <g transform="translate(80 330)" font-family="'DM Sans', sans-serif">
+    <g transform="translate(0 0)">
+      <line x1="0" y1="0" x2="1040" y2="0" stroke="#1f2d25"/>
+      <rect x="2" y="14" width="28" height="28" fill="none" stroke="#864d47"/>
+      <text x="11" y="33" font-family="'DM Mono', monospace" font-size="10" fill="#f18c83">W</text>
+      <text x="46" y="24" font-family="'DM Mono', monospace" font-size="8" fill="#7f8e83">SEQ 141 · 8.3</text>
+      <text x="46" y="42" font-size="11" fill="#d5ded7">Wicket: Liam Jones dismissed (bowled).</text>
+      <text x="1038" y="36" text-anchor="end" font-family="'DM Mono', monospace" font-size="11" fill="#c7f36b">0</text>
+    </g>
+    <g transform="translate(0 58)">
+      <line x1="0" y1="0" x2="1040" y2="0" stroke="#1f2d25"/>
+      <rect x="2" y="14" width="28" height="28" fill="none" stroke="#324238"/>
+      <text x="13" y="33" font-family="'DM Mono', monospace" font-size="10" fill="#d8e2d9">6</text>
+      <text x="46" y="24" font-family="'DM Mono', monospace" font-size="8" fill="#7f8e83">SEQ 140 · 8.2 · GEMINI</text>
+      <text x="46" y="42" font-size="11" fill="#d5ded7">Amir Shah strikes Kabir Singh for six runs.</text>
+      <text x="1038" y="36" text-anchor="end" font-family="'DM Mono', monospace" font-size="11" fill="#c7f36b">6</text>
+    </g>
+    <g transform="translate(0 116)">
+      <line x1="0" y1="0" x2="1040" y2="0" stroke="#1f2d25"/>
+      <rect x="2" y="14" width="28" height="28" fill="none" stroke="#324238"/>
+      <text x="9" y="33" font-family="'DM Mono', monospace" font-size="10" fill="#d8e2d9">WD</text>
+      <text x="46" y="24" font-family="'DM Mono', monospace" font-size="8" fill="#7f8e83">SEQ 139 · 8.2 · FALLBACK</text>
+      <text x="46" y="42" font-size="11" fill="#d5ded7">1 run recorded, wide.</text>
+      <text x="1038" y="36" text-anchor="end" font-family="'DM Mono', monospace" font-size="11" fill="#c7f36b">1</text>
+    </g>
+    <g transform="translate(0 174)">
+      <line x1="0" y1="0" x2="1040" y2="0" stroke="#1f2d25"/>
+      <rect x="2" y="14" width="28" height="28" fill="none" stroke="#324238"/>
+      <text x="13" y="33" font-family="'DM Mono', monospace" font-size="10" fill="#d8e2d9">1</text>
+      <text x="46" y="24" font-family="'DM Mono', monospace" font-size="8" fill="#7f8e83">SEQ 138 · 8.1 · FALLBACK</text>
+      <text x="46" y="42" font-size="11" fill="#d5ded7">1 run recorded.</text>
+      <text x="1038" y="36" text-anchor="end" font-family="'DM Mono', monospace" font-size="11" fill="#c7f36b">1</text>
+    </g>
+    <line x1="0" y1="232" x2="1040" y2="232" stroke="#1f2d25"/>
+    <text x="2" y="256" font-family="'DM Mono', monospace" font-size="9" fill="#7e8e81">Rows are persisted deliveries replayed from PostgreSQL by match sequence.</text>
+  </g>
+</svg>

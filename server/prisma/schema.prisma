@@ -1,0 +1,173 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+enum Role {
+  fan
+  admin
+}
+
+enum MatchStatus {
+  LIVE
+  COMPLETED
+}
+
+model User {
+  id           String        @id @default(cuid())
+  email        String        @unique
+  name         String
+  passwordHash String
+  role         Role          @default(fan)
+  emailVerified Boolean      @default(false)
+  sessionVersion Int         @default(0)
+  predictions  Prediction[]
+  chatMessages ChatMessage[]
+  createdAt    DateTime      @default(now())
+}
+
+model Team {
+  id        String   @id
+  name      String
+  shortName String   @unique
+  players   Player[]
+}
+
+model Player {
+  id     String @id
+  name   String
+  teamId String
+  team   Team   @relation(fields: [teamId], references: [id])
+}
+
+model Match {
+  id           String        @id
+  homeTeamId   String
+  awayTeamId   String
+  status       MatchStatus   @default(LIVE)
+  cycle        Int           @default(1)
+  seq          Int           @default(0)
+  state        Json
+  balls        Ball[]
+  inningsRows  Innings[]
+  predictions  Prediction[]
+  chatMessages ChatMessage[]
+  createdAt    DateTime      @default(now())
+}
+
+model Innings {
+  id      Int    @id @default(autoincrement())
+  matchId String
+  cycle   Int
+  number  Int
+  state   Json
+  balls   Ball[]
+  match   Match  @relation(fields: [matchId], references: [id])
+
+  @@unique([matchId, cycle, number])
+}
+
+model Ball {
+  id                String   @id @default(cuid())
+  matchId           String
+  cycle             Int
+  seq               Int
+  inningsId         Int
+  overNumber        Int
+  deliveryNumber    Int
+  legalBalls        Int
+  batterId          String
+  bowlerId          String
+  nonStrikerId      String
+  batRuns           Int
+  extras            Int
+  extraType         String?
+  totalRuns         Int
+  wicket            Boolean  @default(false)
+  wicketType        String?
+  dismissedPlayerId String?
+  legal             Boolean
+  commentary        String
+  commentarySource  String   @default("fallback")
+  snapshot          Json
+  createdAt         DateTime @default(now())
+  match             Match    @relation(fields: [matchId], references: [id])
+  innings           Innings  @relation(fields: [inningsId], references: [id])
+
+  @@unique([matchId, seq])
+  @@index([matchId, seq])
+  @@index([matchId, cycle, inningsId, overNumber])
+}
+
+model Prediction {
+  id        String   @id @default(cuid())
+  userId    String
+  matchId   String
+  innings   Int
+  over      Int
+  bucket    String
+  points    Int      @default(0)
+  scored    Boolean  @default(false)
+  createdAt DateTime @default(now())
+  user      User     @relation(fields: [userId], references: [id])
+  match     Match    @relation(fields: [matchId], references: [id])
+
+  @@unique([userId, matchId, innings, over])
+  @@index([matchId, innings, over])
+}
+
+model ChatMessage {
+  id        String   @id @default(cuid())
+  matchId   String
+  userId    String
+  text      String
+  createdAt DateTime @default(now())
+  match     Match    @relation(fields: [matchId], references: [id])
+  user      User     @relation(fields: [userId], references: [id])
+}
+
+model CommentaryJob {
+  id        String   @id @default(cuid())
+  matchId   String
+  seq       Int
+  status    String   @default("pending")
+  attempts  Int      @default(0)
+  createdAt DateTime @default(now())
+
+  @@unique([matchId, seq])
+}
+
+model InningsSummary {
+  id         String   @id @default(cuid())
+  matchId    String
+  innings    Int
+  highlights Json
+  createdAt  DateTime @default(now())
+
+  @@unique([matchId, innings])
+}
+
+// Saved cricket provider responses, to stay inside the daily request quota.
+model ProviderCache {
+  key       String   @id
+  data      Json
+  fetchedAt DateTime
+}
+
+// Pending sign-up codes and password reset links. Only hashes of the secrets are stored.
+model EmailCode {
+  id        String   @id
+  purpose   String
+  email     String
+  hash      String
+  data      Json
+  attempts  Int      @default(0)
+  expiresAt DateTime
+
+  @@index([email, purpose])
+}
